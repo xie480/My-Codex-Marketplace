@@ -63,6 +63,16 @@
       "release_url": "https://github.com/xie480/VitaTrace/releases/tag/v0.1.0",
       "release_zip_sha256": "375287f73285541b6c25dfc2470d6416982072800e48dd5496473730843a447f",
       "packaging": "Bundled desktop skill and CLI"
+    },
+    {
+      "id": "scale-atlas",
+      "repository": "https://github.com/xie480/ScaleAtlas",
+      "version": "1.0.0",
+      "commit": "79e4fe1ff25e3dacec45ad8c9b18e0570e29744f",
+      "release_url": "https://github.com/xie480/ScaleAtlas/releases/tag/v1.0.0",
+      "release_zip_sha256": "a5f7a11a3643b0bceb421b4baf679c4ecf5f07cf3fc8e476e99ae5cf98e0726a",
+      "license_commit": "d729e4915f67e9ecb2800757a54f409606c1e397",
+      "packaging": "Bundled skill and CLI; original v1.0.0 source archive, MIT license authorized and added upstream after release"
     }
   ]
 }

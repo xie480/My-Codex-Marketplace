@@ -11,6 +11,7 @@
 - **[Codex Memory Sync](https://github.com/xie480/Codex-Memory-Sync)** · `codex-memory-sync`：授权记忆增量同步与本地查询、导出、恢复预览。
 - **[Storage Guardian](https://github.com/xie480/Storage-Guardian)** · `storage-guardian`：Windows 存储巡检、占用增长归因、白名单与清理审批。
 - **[VitaTrace](https://github.com/xie480/VitaTrace)** · `vitatrace`：本地加密健康档案、自然对话随访与健康记录回顾。
+- **[ScaleAtlas](https://github.com/xie480/ScaleAtlas)** · `scale-atlas`：项目技术栈探查、用户确认式画像、上下文驱动的高并发设计与 Git Worktree 支持。
 
 ## 安装
 
