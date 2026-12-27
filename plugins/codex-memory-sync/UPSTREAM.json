@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/xie480/Codex-Memory-Sync",
+  "tag": "v0.1.0",
+  "commit": "0a26e0bdb246e039a26986094342e888a00f6dba",
+  "archive": "Codex-Memory-Sync-v0.1.0.zip",
+  "sha256": "be5b8fa698eae0982afdc324be8dc7378139a5698a797db756b5f042fe98e20e",
+  "runtime": "Exact release archive files under runtime/; adapter Skill and scripts are marketplace additions."
+}

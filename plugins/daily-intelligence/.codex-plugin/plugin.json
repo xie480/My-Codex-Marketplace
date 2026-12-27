@@ -1,0 +1,22 @@
+{
+  "name": "daily-intelligence",
+  "version": "1.0.0",
+  "description": "Collect and verify GitHub projects, RSS news, and YouTube updates with a shared SQLite report engine.",
+  "author": {
+    "name": "Yilena",
+    "url": "https://github.com/xie480"
+  },
+  "homepage": "https://github.com/xie480/DailyIntelligence",
+  "repository": "https://github.com/xie480/DailyIntelligence",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Daily Intelligence",
+    "shortDescription": "技术情报、GitHub 热点与可靠日报",
+    "longDescription": "收集 GitHub、RSS、官方原文及 YouTube 更新；按主题去重、核实日期与来源，生成可追溯的中文技术日报，并支持明确授权的兴趣反馈。",
+    "developerName": "Yilena",
+    "category": "Productivity",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png"
+  }
+}

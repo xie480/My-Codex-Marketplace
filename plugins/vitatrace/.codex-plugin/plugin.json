@@ -1,0 +1,39 @@
+{
+  "name": "vitatrace",
+  "version": "0.1.0",
+  "description": "生息：本地加密的个人健康记录、症状随访与授权式问询助手，仅用于记录和沟通。",
+  "author": {
+    "name": "Yilena",
+    "url": "https://github.com/xie480"
+  },
+  "homepage": "https://github.com/xie480/VitaTrace",
+  "repository": "https://github.com/xie480/VitaTrace",
+  "license": "MIT",
+  "keywords": [
+    "health-journal",
+    "personal-records",
+    "privacy",
+    "local-first"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "VitaTrace · 生息",
+    "shortDescription": "私密记录每日健康变化，按授权跟进不适。",
+    "longDescription": "在本机可信环境下保存加密健康档案和症状随访，支持报告摘录核对、日周月回顾和经用户独立授权的定时问询。安装不启动建档、问询或上传；需要用户自行配置安全密钥和权限。仅用于记录与沟通，不提供诊断、处方或替代急救。",
+    "developerName": "Yilena",
+    "category": "Productivity",
+    "capabilities": [
+      "Local encrypted records",
+      "Consent-based symptom follow-up",
+      "Private trend summaries"
+    ],
+    "websiteURL": "https://github.com/xie480/VitaTrace",
+    "defaultPrompt": [
+      "请用 VitaTrace 生息介绍私密建档方式，先说明安全设置，不要读取或保存真实健康数据。",
+      "请用虚构样例介绍症状随访和日报，不开启任何定时任务。"
+    ],
+    "brandColor": "#4D9169",
+    "composerIcon": "./assets/vitatrace.png",
+    "logo": "./assets/vitatrace.png"
+  }
+}

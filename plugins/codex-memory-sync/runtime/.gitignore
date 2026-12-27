@@ -1,0 +1,13 @@
+.codex/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+doc/
+.env
+*.local.json
+/Memory/
+/raw/
+/history/
+/exports/
+/pending/

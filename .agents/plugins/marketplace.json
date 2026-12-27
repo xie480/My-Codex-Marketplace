@@ -1,0 +1,93 @@
+{
+  "name": "my-codex-marketplace",
+  "interface": {
+    "displayName": "My Codex Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "codex-task-review",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/xie480/Codex_Review_Hook.git",
+        "sha": "3f9a767a4bfa31dc532ce2cc1be6937b69c2e590"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "frontend-component-research",
+      "source": {
+        "source": "local",
+        "path": "./plugins/frontend-component-research"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "bagu-drill",
+      "source": {
+        "source": "local",
+        "path": "./plugins/bagu-drill"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "daily-intelligence",
+      "source": {
+        "source": "local",
+        "path": "./plugins/daily-intelligence"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "codex-memory-sync",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-memory-sync"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "storage-guardian",
+      "source": {
+        "source": "local",
+        "path": "./plugins/storage-guardian"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    },
+    {
+      "name": "vitatrace",
+      "source": {
+        "source": "local",
+        "path": "./plugins/vitatrace"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

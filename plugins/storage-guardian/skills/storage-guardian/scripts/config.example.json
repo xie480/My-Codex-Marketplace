@@ -1,0 +1,24 @@
+{
+  "data": "%LOCALAPPDATA%\\StorageGuardian",
+  "quick": [
+    "%USERPROFILE%\\Downloads",
+    "%LOCALAPPDATA%\\Temp"
+  ],
+  "repos": [],
+  "expected": {},
+  "locations": [],
+  "budgetGiB": {},
+  "growthGiB": 10,
+  "freeGiB": 20,
+  "freeRatio": 0.1,
+  "largeMiB": 512,
+  "staleDays": 90,
+  "stallDays": 3,
+  "pauseMs": 2,
+  "rules": {},
+  "reviewExclude": [
+    "%LOCALAPPDATA%\\StorageGuardian"
+  ],
+  "referenceRoots": [],
+  "usn": true
+}

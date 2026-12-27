@@ -1,0 +1,43 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Local environments and secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Runtime data should stay outside the source repository.
+runtime/
+data/
+.test-tmp/
+.daily-intelligence-*-*
+daily-intelligence-*-*/
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Editors and OS files
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+Desktop.ini
+
+.codex
+
+# GPT DOTS Skill 的图标随 Skill 一起分发。
+!skills/daily-intelligence-gpt-dots/
+!skills/daily-intelligence-gpt-dots/assets/
+!skills/daily-intelligence-gpt-dots/assets/icon.png

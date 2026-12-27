@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/xie480/DailyIntelligence",
+  "tag": "v1.0.0",
+  "commit": "3f22839a7399728defc0d9097bb96053bb7baa4a",
+  "archive": "DailyIntelligence-v1.0.0.zip",
+  "sha256": "301d199c837510b709210b5883a3e61be6e5667139ef3f6171b0e14135e69568",
+  "runtime": "Exact release archive files under runtime/; adapter Skill and scripts are marketplace additions."
+}

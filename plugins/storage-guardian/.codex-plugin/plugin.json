@@ -1,0 +1,38 @@
+{
+  "name": "storage-guardian",
+  "version": "0.1.0",
+  "description": "Inspect Windows storage growth and review cleanup candidates locally without automatic deletion.",
+  "author": {
+    "name": "Yilena",
+    "url": "https://github.com/xie480"
+  },
+  "homepage": "https://github.com/xie480/Storage-Guardian",
+  "repository": "https://github.com/xie480/Storage-Guardian",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "windows",
+    "storage",
+    "disk",
+    "worktree",
+    "read-only"
+  ],
+  "interface": {
+    "displayName": "Storage Guardian",
+    "shortDescription": "Windows 存储巡检与清理候选审核",
+    "longDescription": "本地 Windows 存储快照、USN 增量、报告、Git 工作树与模型引用核查。任何清理须由本人独立核对并通过 Windows Hello。",
+    "developerName": "Yilena",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Local CLI",
+      "Private local data"
+    ],
+    "websiteURL": "https://github.com/xie480/Storage-Guardian",
+    "defaultPrompt": [
+      "分析我的 Windows 存储变化，先核对扫描范围。"
+    ],
+    "brandColor": "#287D81",
+    "composerIcon": "./assets/storage-guardian.svg",
+    "logo": "./assets/storage-guardian.svg"
+  }
+}

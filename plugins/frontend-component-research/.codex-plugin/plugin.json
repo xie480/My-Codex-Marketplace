@@ -1,0 +1,36 @@
+{
+  "name": "frontend-component-research",
+  "version": "0.1.0",
+  "description": "Research reusable frontend components before implementation.",
+  "author": {
+    "name": "Yilena",
+    "url": "https://github.com/xie480"
+  },
+  "homepage": "https://github.com/xie480/Frontend-Component-Research",
+  "repository": "https://github.com/xie480/Frontend-Component-Research",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "frontend",
+    "research",
+    "design",
+    "components"
+  ],
+  "interface": {
+    "displayName": "Frontend Component Research",
+    "shortDescription": "前端组件与交互调研",
+    "longDescription": "优先复用项目内组件，跨组件库查找合适的设计与交互模式，并核对组件许可、运行依赖与可访问性。仅调研时保持只读，不自动安装第三方代码。",
+    "developerName": "Yilena",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Component research",
+      "License and dependency checks"
+    ],
+    "websiteURL": "https://github.com/xie480/Frontend-Component-Research",
+    "defaultPrompt": [
+      "为我的 React 项目调研合适的组件和交互方案，不修改代码。"
+    ],
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

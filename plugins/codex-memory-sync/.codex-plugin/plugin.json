@@ -1,0 +1,22 @@
+{
+  "name": "codex-memory-sync",
+  "version": "0.1.0",
+  "description": "Back up authorized Codex memory locally, merge verified summary deltas, and query or export portable project context.",
+  "author": {
+    "name": "Yilena",
+    "url": "https://github.com/xie480"
+  },
+  "homepage": "https://github.com/xie480/Codex-Memory-Sync",
+  "repository": "https://github.com/xie480/Codex-Memory-Sync",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Memory Sync",
+    "shortDescription": "本机 AI 记忆增量备份与项目交接",
+    "longDescription": "在本机对获授权的 Codex 原始记忆进行增量字节级备份；合并经脱敏审核的 ChatGPT、Dots 结构化摘要，支持项目交接、查询及恢复预览。真实记忆不进入插件目录或公共存储。",
+    "developerName": "Yilena",
+    "category": "Productivity",
+    "logo": "./assets/icon.svg",
+    "composerIcon": "./assets/icon.svg"
+  }
+}

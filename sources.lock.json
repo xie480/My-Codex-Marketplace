@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "id": "codex-task-review",
+      "repository": "https://github.com/xie480/Codex_Review_Hook",
+      "version": "0.1.0",
+      "commit": "3f9a767a4bfa31dc532ce2cc1be6937b69c2e590",
+      "release_url": "https://github.com/xie480/Codex_Review_Hook/releases/tag/v0.1.0",
+      "release_zip_sha256": "b87d6ff721ea8dadd130e9ff825b38fcdbb3bd4ff143c82ab6f50f6b6d35bb32",
+      "packaging": "Git-backed plugin; original hook manifest, pinned commit"
+    },
+    {
+      "id": "frontend-component-research",
+      "repository": "https://github.com/xie480/Frontend-Component-Research",
+      "version": "0.1.0",
+      "commit": "e9645a8340add235328489b19aeccdaf82879b79",
+      "release_url": "https://github.com/xie480/Frontend-Component-Research/releases/tag/v0.1.0",
+      "release_zip_sha256": "5cb2bc7c252817f83a80787d494ff72b926e29d9c7a378b3c54cd10bbbb05284",
+      "packaging": "Bundled skill; no runtime dependency"
+    },
+    {
+      "id": "bagu-drill",
+      "repository": "https://github.com/xie480/bagu-drill",
+      "version": "0.1.0",
+      "commit": "25548db0fe5f49641b052ddf598e9ddabfd856bb",
+      "release_url": "https://github.com/xie480/bagu-drill/releases/tag/v0.1.0",
+      "release_zip_sha256": "eea21041a270a059a29f3c607f001ab2c6df9d4bad092673af6b0ea0db2c2caa",
+      "packaging": "Bundled skill and runtime"
+    },
+    {
+      "id": "daily-intelligence",
+      "repository": "https://github.com/xie480/DailyIntelligence",
+      "version": "1.0.0",
+      "commit": "3f22839a7399728defc0d9097bb96053bb7baa4a",
+      "release_url": "https://github.com/xie480/DailyIntelligence/releases/tag/v1.0.0",
+      "release_zip_sha256": "301d199c837510b709210b5883a3e61be6e5667139ef3f6171b0e14135e69568",
+      "packaging": "Bundled DOTS skill and CLI"
+    },
+    {
+      "id": "codex-memory-sync",
+      "repository": "https://github.com/xie480/Codex-Memory-Sync",
+      "version": "0.1.0",
+      "commit": "0a26e0bdb246e039a26986094342e888a00f6dba",
+      "release_url": "https://github.com/xie480/Codex-Memory-Sync/releases/tag/v0.1.0",
+      "release_zip_sha256": "be5b8fa698eae0982afdc324be8dc7378139a5698a797db756b5f042fe98e20e",
+      "packaging": "Bundled skill and CLI"
+    },
+    {
+      "id": "storage-guardian",
+      "repository": "https://github.com/xie480/Storage-Guardian",
+      "version": "0.1.0",
+      "commit": "cfcf6f4c87948be9b96298f4fb645b144de4f377",
+      "release_url": "https://github.com/xie480/Storage-Guardian/releases/tag/v0.1.0",
+      "release_zip_sha256": "ef4ccec9d37c0e170edc0cd36c776cf3bc776911ebec3f2e2ea0868d9e4bb15a",
+      "packaging": "Bundled Windows skill and CLI"
+    },
+    {
+      "id": "vitatrace",
+      "repository": "https://github.com/xie480/VitaTrace",
+      "version": "0.1.0",
+      "commit": "8dc93c102538a6bddeabf9ea8a42b235ead820b8",
+      "release_url": "https://github.com/xie480/VitaTrace/releases/tag/v0.1.0",
+      "release_zip_sha256": "375287f73285541b6c25dfc2470d6416982072800e48dd5496473730843a447f",
+      "packaging": "Bundled desktop skill and CLI"
+    }
+  ]
+}

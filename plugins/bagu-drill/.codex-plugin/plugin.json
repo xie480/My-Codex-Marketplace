@@ -1,0 +1,38 @@
+{
+  "name": "bagu-drill",
+  "version": "0.1.0",
+  "description": "One-question-at-a-time Chinese engineering interview preparation with local practice records and cited questions.",
+  "author": {
+    "name": "Yilena",
+    "url": "https://github.com/xie480"
+  },
+  "homepage": "https://github.com/xie480/bagu-drill",
+  "repository": "https://github.com/xie480/bagu-drill",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "interview",
+    "chinese",
+    "coding",
+    "backend",
+    "education"
+  ],
+  "interface": {
+    "displayName": "八股陪练",
+    "shortDescription": "真实面经逐题练习与错题复盘",
+    "longDescription": "面向中国大陆校招、社招后端岗位，以实际回答做判分、追问和复盘，支持 MySQL、Redis、MQ、RocketMQ、Kafka、RabbitMQ，进度保存在本地。",
+    "developerName": "Yilena",
+    "category": "Productivity",
+    "capabilities": [
+      "Local CLI",
+      "Private local data"
+    ],
+    "websiteURL": "https://github.com/xie480/bagu-drill",
+    "defaultPrompt": [
+      "使用八股陪练继续练习，先选择技术栈。"
+    ],
+    "brandColor": "#476EB4",
+    "composerIcon": "./assets/bagu-drill.png",
+    "logo": "./assets/bagu-drill.png"
+  }
+}
