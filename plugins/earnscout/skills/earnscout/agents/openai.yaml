@@ -1,0 +1,4 @@
+interface:
+  display_name: "EarnScout 副业发现"
+  short_description: "双轨探索真实付费需求，结合个人资源核验副业机会与风险"
+  default_prompt: "用 $earnscout 先确认我的能力，再跨平台查找订单和持续市场，分别列出可立即尝试、待核实和暂不适合的机会。"

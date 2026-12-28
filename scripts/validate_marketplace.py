@@ -1,4 +1,5 @@
 """Verify declared Marketplace packages without installing or executing them."""
+import hashlib
 import json
 import pathlib
 import re
@@ -34,6 +35,16 @@ for item in m["plugins"]:
     for key in ("composerIcon","logo"):
         assert inside(package,manifest["interface"][key]).is_file()
     skills=inside(package,manifest["skills"])
+    # Source-locked plugin trees can be verified offline independently of the
+    # original release archive. The digest binds ordered relative names and
+    # exact bytes via their individual SHA-256 hashes.
+    if "skill_tree_sha256" in spec:
+        bundled=sorted((p for p in skills.rglob("*") if p.is_file()),
+                       key=lambda p:p.relative_to(skills).as_posix())
+        payload="".join(f"{hashlib.sha256(p.read_bytes()).hexdigest()}  "
+                        f"{p.relative_to(skills).as_posix()}\n" for p in bundled)
+        assert len(bundled)==spec["skill_file_count"], f"Skill file count mismatch: {name}"
+        assert hashlib.sha256(payload.encode("utf-8")).hexdigest()==spec["skill_tree_sha256"], f"Skill digest mismatch: {name}"
     files=list(skills.glob("*/SKILL.md"))
     assert files, f"Missing skills in {name}"
     for path in files:
@@ -42,5 +53,5 @@ for item in m["plugins"]:
         assert re.search(r"^description:\s*\S+",text,re.M)
     print(name,spec["version"],len(files),"skill(s)")
 assert seen==set(locked)
-assert len(seen)==8, "Expected exactly eight plugins"
+assert len(seen)==10, "Expected exactly ten plugins"
 print("Marketplace structure verified:",len(seen),"plugins")

@@ -67,12 +67,35 @@
     {
       "id": "scale-atlas",
       "repository": "https://github.com/xie480/ScaleAtlas",
-      "version": "1.0.0",
-      "commit": "79e4fe1ff25e3dacec45ad8c9b18e0570e29744f",
-      "release_url": "https://github.com/xie480/ScaleAtlas/releases/tag/v1.0.0",
-      "release_zip_sha256": "a5f7a11a3643b0bceb421b4baf679c4ecf5f07cf3fc8e476e99ae5cf98e0726a",
-      "license_commit": "d729e4915f67e9ecb2800757a54f409606c1e397",
-      "packaging": "Bundled skill and CLI; original v1.0.0 source archive, MIT license authorized and added upstream after release"
+      "version": "1.1.0",
+      "commit": "2d93a5f8b25f6a4d630db6aaac92a1e6d9483342",
+      "release_url": "https://github.com/xie480/ScaleAtlas/releases/tag/v1.1.0",
+      "release_zip_sha256": "7a6d2cae0eda1a55ff803b2566756e343e5e870f37367c9366beecb3d82b4f83",
+      "skill_file_count": 4,
+      "skill_tree_sha256": "13b08efdfc70d13229e99c13fe42516f2f48b06d746f0c52a4fb341f4935d8bd",
+      "packaging": "Bundled complete upstream Skill and CLI; confirmed project context and structured workload targets"
+    },
+    {
+      "id": "scale-proof",
+      "repository": "https://github.com/xie480/ScaleProof",
+      "version": "0.2.0",
+      "commit": "e4b166b373756a5db2e30df551e64ad789d7e5ac",
+      "release_url": "https://github.com/xie480/ScaleProof/releases/tag/v0.2.0",
+      "release_zip_sha256": "18b36ee494d8e3b79d7ddd72cea1463ee85e93ff6a3b831f409cc8256aec5740",
+      "skill_file_count": 62,
+      "skill_tree_sha256": "1c1b9451635d7bd0ce2f18d960b9d34696016d19136280cfdd0412beabd246a3",
+      "packaging": "Bundled complete upstream Skill and CLI; requires separately trusted ScaleAtlas v1; tests require explicit isolated authorization"
+    },
+    {
+      "id": "earnscout",
+      "repository": "https://github.com/xie480/EarnScout",
+      "version": "0.2.0",
+      "commit": "9c87144d0962215b5d8c7a6ad0577a2f422e36cb",
+      "release_url": "https://github.com/xie480/EarnScout/releases/tag/v0.2.0",
+      "release_zip_sha256": "8b5bbb4f0d2cd0c18c2ccc1d33481a1e8c72c9bfeba78ea4407c32f137986dcc",
+      "skill_file_count": 5,
+      "skill_tree_sha256": "b9ccae8e752c957a46025dc277ce58d1b57a48463362ca949691b7e007c55903",
+      "packaging": "Bundled complete upstream Dots Skill and local CLI; active research requires authorized Dots cloud browser and private workspace; no automatic scheduling"
     }
   ]
 }

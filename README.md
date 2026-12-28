@@ -12,6 +12,8 @@
 - **[Storage Guardian](https://github.com/xie480/Storage-Guardian)** · `storage-guardian`：Windows 存储巡检、占用增长归因、白名单与清理审批。
 - **[VitaTrace](https://github.com/xie480/VitaTrace)** · `vitatrace`：本地加密健康档案、自然对话随访与健康记录回顾。
 - **[ScaleAtlas](https://github.com/xie480/ScaleAtlas)** · `scale-atlas`：项目技术栈探查、用户确认式画像、上下文驱动的高并发设计与 Git Worktree 支持。
+- **[ScaleProof](https://github.com/xie480/ScaleProof)** · `scale-proof`：读取可信 ScaleAtlas 画像，审查并发正确性、负载与稳定性、前端性能；只在已明确授权的隔离环境复验。
+- **[EarnScout](https://github.com/xie480/EarnScout)** · `earnscout`：面向 Dots 的双轨副业机会研究、付费证据核验、私有候选库及复查。
 
 ## 安装
 
@@ -31,7 +33,7 @@ codex plugin add bagu-drill@my-codex-marketplace
 
 可将插件 ID 替换为上方任一 ID。安装后重新启动 Codex 会话，在支持插件的 ChatGPT 桌面端也可按需启用。对于已有同名独立 Skill 或其他 Marketplace 安装，应先核对来源与版本，避免同一 Skill/Hook 重复运行，不会自动替换原有配置。
 
-Hooks 类插件请使用 `/hooks` 检查并确认信任。Python CLI 类插件需按各插件安装说明满足运行时和依赖；安装市场并不等于已配置 Dots、Hermes 或定时任务。
+Hooks 类插件请使用 `/hooks` 检查并确认信任。Python CLI 类插件需按各插件安装说明满足运行时和依赖。ScaleProof 还需要从可信安装目录获得 ScaleAtlas v1 的实际路径，先完成画像确认。EarnScout 的实际网页研究需要 Dots 自有云端浏览器与私有持久工作区，普通 Codex 环境无此能力时不得模拟成功。安装市场并不等于已配置 Dots、Hermes 或定时任务。
 
 ## 更新与卸载
 
@@ -45,7 +47,7 @@ codex plugin remove frontend-component-research@my-codex-marketplace
 
 ## 运行边界
 
-- 插件是可选安装，不自动执行磁盘清理、上传记忆、部署定时任务或发送消息。Storage Guardian 的删除仍需用户审批；VitaTrace 默认本地加密，并且必须先获得建档与问询同意。
+- 插件是可选安装，不自动执行磁盘清理、上传记忆、部署定时任务或发送消息。Storage Guardian 的删除仍需用户审批；VitaTrace 默认本地加密，并且必须先获得建档与问询同意。ScaleAtlas 不自动安装依赖或压测；ScaleProof 不修改画像、没有明确隔离授权只做审查与计划，不向生产或未知目标发请求；EarnScout 仅做研究，不自动注册、发布、接单、联系他人、付费或配置后台任务。
 - 发行包来自已验证的公开 Release，不包含个人健康档案、记忆数据库、访问密钥、个人配置或生产日志。
 - 此处是 GitHub 托管、可自行安装的 Codex Marketplace，并非 OpenAI 官方公共插件目录。
 - [sources.lock.json](sources.lock.json) 记录来源仓库、版本与提交。Codex Task Review 使用固定上游提交，其余插件使用公开版本中的代码和 Skill 封装为可安装目录。

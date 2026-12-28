@@ -1,0 +1,4 @@
+interface:
+  display_name: "ScaleProof"
+  short_description: "验证并发正确性、服务负载、浏览器性能与资源恢复"
+  default_prompt: "用 $scale-proof 审查项目实际技术栈，按画像设计隔离验证并核对实测证据。"

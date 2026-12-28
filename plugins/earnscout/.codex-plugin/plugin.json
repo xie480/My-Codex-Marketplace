@@ -1,0 +1,39 @@
+{
+  "name": "earnscout",
+  "version": "0.2.0",
+  "description": "面向 Dots 云端公开浏览器的副业机会研究、证据核验与私有候选管理 Skill。",
+  "author": {
+    "name": "Yilena",
+    "url": "https://github.com/xie480"
+  },
+  "homepage": "https://github.com/xie480/EarnScout",
+  "repository": "https://github.com/xie480/EarnScout",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "research",
+    "side-projects",
+    "opportunity",
+    "evidence",
+    "private-data"
+  ],
+  "interface": {
+    "displayName": "EarnScout",
+    "shortDescription": "副业发现与付费需求核验",
+    "longDescription": "按个人能力和投入条件研究熟悉及陌生领域的短期、长期机会，核对真实付费需求、成本、竞争与准入。实际研究需 Dots 自有云端浏览器和私有持久工作区；不自动接单、注册、联系、付费或开启定时任务。",
+    "developerName": "Yilena",
+    "category": "Productivity",
+    "capabilities": [
+      "Opportunity research",
+      "Evidence verification",
+      "Private candidate tracking"
+    ],
+    "websiteURL": "https://github.com/xie480/EarnScout",
+    "defaultPrompt": [
+      "用 EarnScout 按我的技能和可投入时间研究可核实的短期与长期机会，先确认能力档案。"
+    ],
+    "brandColor": "#3D7059",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

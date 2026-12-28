@@ -1,0 +1,39 @@
+{
+  "name": "scale-proof",
+  "version": "0.2.0",
+  "description": "基于可信 ScaleAtlas 画像执行证据驱动的并发、容量、稳定性及前端性能验证。",
+  "author": {
+    "name": "Yilena",
+    "url": "https://github.com/xie480"
+  },
+  "homepage": "https://github.com/xie480/ScaleProof",
+  "repository": "https://github.com/xie480/ScaleProof",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "concurrency",
+    "performance",
+    "load-testing",
+    "stability",
+    "evidence"
+  ],
+  "interface": {
+    "displayName": "ScaleProof",
+    "shortDescription": "并发、性能与稳定性验证",
+    "longDescription": "读取可信已确认的 ScaleAtlas 画像，按技术栈选择专项清单：并发正确性、负载、稳定性与前端复验。只在已明确授权的隔离环境执行；不会修改画像、自动测试生产或未知目标。",
+    "developerName": "Yilena",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Concurrency correctness",
+      "Performance evidence",
+      "Isolated test planning"
+    ],
+    "websiteURL": "https://github.com/xie480/ScaleProof",
+    "defaultPrompt": [
+      "使用 ScaleProof 对当前项目做静态审查及负载测试计划，先核对可信 ScaleAtlas 画像与授权范围。"
+    ],
+    "brandColor": "#27577D",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

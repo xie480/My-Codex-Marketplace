@@ -1,6 +1,6 @@
 {
   "name": "scale-atlas",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "面向 Codex 的项目上下文与高并发设计 Skill，基于真实技术栈、业务规模与性能目标约束开发。",
   "author": {
     "name": "Yilena",
@@ -20,7 +20,7 @@
   "interface": {
     "displayName": "ScaleAtlas",
     "shortDescription": "项目画像与高并发设计",
-    "longDescription": "扫描项目真实技术栈与部署线索，经两轮用户确认形成项目画像；后续设计、编码、测试与评审读取已确认画像和可比性能基线，避免简易设计或过度设计。支持 Git Worktree 隔离；不会自动安装依赖、执行压测或替换技术栈。",
+    "longDescription": "扫描项目真实技术栈与部署线索，经两轮用户确认形成项目画像；支持结构化负载目标（用户数、在线数、并发、QPS、数据量）及版本化证据，未知值保留未知。后续设计、实现、测试与评审读取确认画像和可比性能基线。支持 Git Worktree 隔离；不会自动压测、安装依赖或替换技术栈。",
     "developerName": "Yilena",
     "category": "Developer Tools",
     "capabilities": [
