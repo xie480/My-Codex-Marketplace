@@ -1,0 +1,8 @@
+/.codex/
+/.project-context/
+/doc/
+__pycache__/
+*.sqlite*
+*.db*
+.env
+/data/

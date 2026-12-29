@@ -16,6 +16,8 @@ A collection of Codex plugins and Skills maintained by Yilena. It provides a sin
 - **[ScaleAtlas](https://github.com/xie480/ScaleAtlas)** · `scale-atlas`: Project technology stack discovery, user-confirmed profiles, context-driven high-concurrency design, and Git Worktree support.
 - **[ScaleProof](https://github.com/xie480/ScaleProof)** · `scale-proof`: Reads trusted ScaleAtlas profiles to review concurrency correctness, load, stability, and frontend performance; retests only in explicitly authorized isolated environments.
 - **[EarnScout](https://github.com/xie480/EarnScout)** · `earnscout`: Dual-track side-income opportunity research for Dots, paid-demand evidence verification, a private candidate store, and follow-up checks.
+- **[InterviewPilot](https://github.com/xie480/InterviewPilot)** · `interview-pilot`: Multi-interview management, evidence-based preparation, specialist Skill coordination, and retrospective reviews.
+- **[AlgoDrill](https://github.com/xie480/AlgoDrill)** · `algodrill`: Local Java ACM workbench, Hot 100 practice, compilation and judging, review, and InterviewPilot integration.
 
 ## Installation
 

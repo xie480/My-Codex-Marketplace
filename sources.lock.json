@@ -98,6 +98,28 @@
       "skill_file_count": 5,
       "skill_tree_sha256": "b9ccae8e752c957a46025dc277ce58d1b57a48463362ca949691b7e007c55903",
       "packaging": "Bundled complete upstream Dots Skill and local CLI; active research requires authorized Dots cloud browser and private workspace; no automatic scheduling"
+    },
+    {
+      "id": "interview-pilot",
+      "repository": "https://github.com/xie480/InterviewPilot",
+      "version": "0.1.0",
+      "commit": "4ad015ce9d55410d2bdb428e8f2d48cbe5955907",
+      "release_url": "https://github.com/xie480/InterviewPilot/releases/tag/v0.1.0",
+      "release_zip_sha256": "8fe1ac6e4c4f12f067a19df385c7d4b7878cb556795c0bc78d5e825d1b0f98dd",
+      "skill_file_count": 15,
+      "skill_tree_sha256": "3171ec46cca8463f2a6bbbc3a900c821c38bce04325d6b9ef2023399d29bbc5d",
+      "packaging": "Bundled complete upstream Skill and runtime; MIT license and third-party notices preserved; no automatic install or personal data"
+    },
+    {
+      "id": "algodrill",
+      "repository": "https://github.com/xie480/AlgoDrill",
+      "version": "0.1.0",
+      "commit": "59baba19d0bbd65f1c8fcbacaf8f55b98df0bb3a",
+      "release_url": "https://github.com/xie480/AlgoDrill/releases/tag/v0.1.0",
+      "release_zip_sha256": "cedba8b622ff2e908909887210ae64ea045b3b996fed5b682c42b9f992ba7ad1",
+      "skill_file_count": 121,
+      "skill_tree_sha256": "0449b1954737763d91fbc2e9eeca3e39fcbf81e9c272034653b40bcc2e4e638f",
+      "packaging": "Bundled complete upstream Skill and runtime; MIT license and third-party notices preserved; no automatic install or personal data"
     }
   ]
 }

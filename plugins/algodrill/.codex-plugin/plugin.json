@@ -1,0 +1,37 @@
+{
+  "name": "algodrill",
+  "version": "0.1.0",
+  "description": "Hot 100 本地 GUI、Java真实编译判题、专项和错题复盘，并支持 InterviewPilot 联动。",
+  "author": {
+    "name": "Yilena",
+    "url": "https://github.com/xie480"
+  },
+  "homepage": "https://github.com/xie480/AlgoDrill",
+  "repository": "https://github.com/xie480/AlgoDrill",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "interview",
+    "education",
+    "local-data"
+  ],
+  "interface": {
+    "displayName": "AlgoDrill",
+    "shortDescription": "本地 Java ACM 算法陪练",
+    "longDescription": "Hot 100 本地 GUI、Java真实编译判题、专项和错题复盘，并支持 InterviewPilot 联动。仅运行用户确认可信的代码；Job Object 不是文件或网络沙箱。训练 SQLite 明文保存；本地用例不是力扣官方隐藏测试；未经确认不创建提醒。",
+    "developerName": "Yilena",
+    "category": "Productivity",
+    "capabilities": [
+      "Local CLI",
+      "Private local data",
+      "Specialist Skill integration"
+    ],
+    "websiteURL": "https://github.com/xie480/AlgoDrill",
+    "defaultPrompt": [
+      "使用 AlgoDrill 开始今天的 Java ACM 一题，先不要提示解法。"
+    ],
+    "brandColor": "#7D5545",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

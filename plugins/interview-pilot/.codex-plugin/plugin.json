@@ -1,0 +1,37 @@
+{
+  "name": "interview-pilot",
+  "version": "0.1.0",
+  "description": "面向中国大陆技术研发岗，按 JD、简历与证据统筹多场面试，支持 bagu-drill、AlgoDrill 联动和授权复盘。",
+  "author": {
+    "name": "Yilena",
+    "url": "https://github.com/xie480"
+  },
+  "homepage": "https://github.com/xie480/InterviewPilot",
+  "repository": "https://github.com/xie480/InterviewPilot",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "interview",
+    "education",
+    "local-data"
+  ],
+  "interface": {
+    "displayName": "InterviewPilot",
+    "shortDescription": "面试备战与综合模拟",
+    "longDescription": "面向中国大陆技术研发岗，按 JD、简历与证据统筹多场面试，支持 bagu-drill、AlgoDrill 联动和授权复盘。仅授权后建档；本地加密不能隔离同账户恶意进程；不自动创建定时任务。",
+    "developerName": "Yilena",
+    "category": "Productivity",
+    "capabilities": [
+      "Local CLI",
+      "Private local data",
+      "Specialist Skill integration"
+    ],
+    "websiteURL": "https://github.com/xie480/InterviewPilot",
+    "defaultPrompt": [
+      "用 InterviewPilot 根据我确认的岗位与面试时间安排今天的备战。"
+    ],
+    "brandColor": "#496999",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

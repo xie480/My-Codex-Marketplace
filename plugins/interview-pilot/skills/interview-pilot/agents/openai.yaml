@@ -1,0 +1,4 @@
+interface:
+  display_name: "InterviewPilot 面试备战"
+  short_description: "按岗位和项目证据规划多场面试，主持模拟并记录复盘"
+  default_prompt: "用 $interview-pilot 根据我的面试时间、JD 和已有证据安排备战。"

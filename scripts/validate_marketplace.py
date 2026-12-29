@@ -53,5 +53,5 @@ for item in m["plugins"]:
         assert re.search(r"^description:\s*\S+",text,re.M)
     print(name,spec["version"],len(files),"skill(s)")
 assert seen==set(locked)
-assert len(seen)==10, "Expected exactly ten plugins"
+assert len(seen)==12, "Expected twelve plugins"
 print("Marketplace structure verified:",len(seen),"plugins")

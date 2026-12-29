@@ -1,0 +1,4 @@
+{
+  "task": {"v":1,"id":"t7","owner":"AlgoDrill","topic":"滑窗","difficulty":"中等","minutes":20,"focus":"边界"},
+  "result": {"v":1,"task":"t7","owner":"AlgoDrill","submission":"fixture-1","verdict":"WA","independent":true,"retest_of":null,"answer":"合成占位文本，仅校验协议"}
+}

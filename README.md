@@ -16,6 +16,8 @@
 - **[ScaleAtlas](https://github.com/xie480/ScaleAtlas)** · `scale-atlas`：项目技术栈探查、用户确认式画像、上下文驱动的高并发设计与 Git Worktree 支持。
 - **[ScaleProof](https://github.com/xie480/ScaleProof)** · `scale-proof`：读取可信 ScaleAtlas 画像，审查并发正确性、负载与稳定性、前端性能；只在已明确授权的隔离环境复验。
 - **[EarnScout](https://github.com/xie480/EarnScout)** · `earnscout`：面向 Dots 的双轨副业机会研究、付费证据核验、私有候选库及复查。
+- **[InterviewPilot](https://github.com/xie480/InterviewPilot)** · `interview-pilot`：面向中国大陆技术研发岗，按 JD、简历与证据统筹多场面试，支持 bagu-drill、AlgoDrill 联动和授权复盘。
+- **[AlgoDrill](https://github.com/xie480/AlgoDrill)** · `algodrill`：Hot 100 本地 GUI、Java真实编译判题、专项和错题复盘，并支持 InterviewPilot 联动。
 
 ## 安装
 

@@ -1,0 +1,11 @@
+.codex/
+.project-context/
+doc/
+__pycache__/
+*.sqlite*
+*.db*
+*.wav
+*.mp3
+*.m4a
+.env
+private/

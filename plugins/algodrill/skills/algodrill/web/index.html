@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AlgoDrill · Java 训练</title>
+  <link rel="stylesheet" href="/style.css" />
+  <header>
+    <strong><i>∕A</i> AlgoDrill</strong>
+    <button id="choose">切换训练</button>
+    <button id="stats">能力画像</button>
+    <span id="mode"></span><time id="timer"></time>
+    <button id="end" hidden>交卷</button>
+    <button id="stop">退出</button>
+  </header>
+  <main>
+    <section class="paper">
+      <nav id="tabs"></nav>
+      <div class="eyebrow" id="number"></div>
+      <h1 id="title"></h1>
+      <p id="desc"></p>
+      <h3>输入格式</h3>
+      <p id="input"></p>
+      <h3>输出格式</h3>
+      <p id="output"></p>
+      <h3>样例输入</h3>
+      <pre id="sampleIn"></pre>
+      <h3>样例输出</h3>
+      <pre id="sampleOut"></pre>
+      <h3>本地限制</h3>
+      <p id="range"></p>
+      <button id="hint">请求一级提示</button>
+      <pre id="guide" hidden></pre>
+    </section>
+    <section class="editor">
+      <div class="bar">
+        <b>☕　Main.java</b><span>Java / ACM</span
+        ><button id="reset">重置</button>
+      </div>
+      <div class="canvas">
+        <pre id="lines"></pre>
+        <div class="stack">
+          <pre id="colors" aria-hidden="true"></pre>
+          <textarea
+            id="source"
+            aria-label="Java 源码"
+            wrap="off"
+            spellcheck="false"
+            autocomplete="off"
+            autocorrect="off"
+          ></textarea>
+        </div>
+      </div>
+      <div class="bar foot">
+        <span>UTF-8　 ·　 Tab 4</span><span id="saved"></span>
+      </div>
+    </section>
+    <section class="results">
+      <div class="bar">
+        <b>运行与评测</b><button id="history">提交记录</button>
+      </div>
+      <label for="stdin">自定义输入　stdin</label>
+      <textarea id="stdin" spellcheck="false"></textarea>
+      <div class="row">
+        <button id="sample">▷ 运行样例</button
+        ><button id="run">自定义运行</button>
+      </div>
+      <h3 id="status" role="status">等待运行</h3>
+      <pre id="stdout">stdout</pre>
+      <pre id="stderr" hidden></pre>
+      <details id="resource" hidden>
+        <summary>逐组资源</summary>
+        <pre id="measure"></pre>
+      </details>
+      <div class="submit">
+        <label><input type="checkbox" id="own" /> 本次独立作答</label>
+        <label
+          ><input type="checkbox" id="trust" />
+          我确认代码可信，可使用本机权限</label
+        >
+        <small>Job 限制资源，文件和网络仍可访问。</small>
+        <button class="primary" id="submit">提交评测　↗</button>
+      </div>
+    </section>
+  </main>
+  <dialog id="modal">
+    <button id="close">关闭</button>
+    <h2 id="heading"></h2>
+    <div id="content"></div>
+  </dialog>
+  <template id="options"
+    ><form>
+      <label
+        >训练模式<select name="mode">
+          <option>每日一题</option>
+          <option>专项训练</option>
+          <option>错题复练</option>
+          <option>公司专项</option>
+          <option>模拟笔试</option>
+        </select></label
+      >
+      <label>题型<input name="topic" placeholder="例如 滑动窗口" /></label>
+      <label
+        >目标公司<input name="company" placeholder="例如 字节跳动"
+      /></label>
+      <label
+        >岗位关注点<input name="role" placeholder="例如 后端开发 / 堆"
+      /></label>
+      <label
+        >训练分钟<input
+          name="minutes"
+          type="number"
+          min="1"
+          max="1440"
+          value="60"
+          required
+      /></label>
+      <button class="primary">开始训练</button>
+    </form></template
+  >
+  <template id="reflection"
+    ><form>
+      <label
+        >思路与时间、空间复杂度<textarea required name="complexity"></textarea>
+      </label>
+      <label
+        >错误根因或边界检查<textarea required name="cause"></textarea>
+      </label>
+      <label
+        >如何迁移至同类题<textarea required name="transfer"></textarea>
+      </label>
+      <button class="primary">保存复盘</button>
+    </form></template
+  >
+  <div id="error" hidden role="alert"></div>
+  <script src="/app.js"></script>
+</html>
