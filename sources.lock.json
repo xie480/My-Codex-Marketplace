@@ -49,11 +49,13 @@
     {
       "id": "storage-guardian",
       "repository": "https://github.com/xie480/Storage-Guardian",
-      "version": "0.1.0",
-      "commit": "cfcf6f4c87948be9b96298f4fb645b144de4f377",
-      "release_url": "https://github.com/xie480/Storage-Guardian/releases/tag/v0.1.0",
-      "release_zip_sha256": "ef4ccec9d37c0e170edc0cd36c776cf3bc776911ebec3f2e2ea0868d9e4bb15a",
-      "packaging": "Bundled Windows skill and CLI"
+      "version": "0.2.0",
+      "commit": "71e2bad6a061569dffb56a38551c50332ff60601",
+      "release_url": "https://github.com/xie480/Storage-Guardian/releases/tag/v0.2.0",
+      "release_zip_sha256": "d4acf63656ae4adce2e47ea4416827c1eab0bd6056189aa780a93c85b56840fb",
+      "packaging": "Bundled Windows skill and CLI; portable LOCALAPPDATA defaults; local-interactive-v2 approval, no automatic cleanup",
+      "skill_file_count": 19,
+      "skill_tree_sha256": "7128a4a88187f7650110014f3695b9347369b55c7582995b3e51e020e735f98c"
     },
     {
       "id": "vitatrace",

@@ -1,6 +1,6 @@
 {
   "name": "storage-guardian",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Inspect Windows storage growth and review cleanup candidates locally without automatic deletion.",
   "author": {
     "name": "Yilena",
@@ -20,7 +20,7 @@
   "interface": {
     "displayName": "Storage Guardian",
     "shortDescription": "Windows 存储巡检与清理候选审核",
-    "longDescription": "本地 Windows 存储快照、USN 增量、报告、Git 工作树与模型引用核查。任何清理须由本人独立核对并通过 Windows Hello。",
+    "longDescription": "本地 Windows 存储快照、USN 增量、报告、Git 工作树与模型引用核查，支持指定缓存目录清单式预览。清理须本人在独立终端核对具体计划并输入完整动作及摘要，不依赖 Windows Hello。",
     "developerName": "Yilena",
     "category": "Developer Tools",
     "capabilities": [
