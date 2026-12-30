@@ -1,0 +1,37 @@
+{
+  "name": "everdate",
+  "version": "0.1.0",
+  "description": "管理公历、农历纪念日与里程碑，支持分阶段提醒、活动策划和授权 Google Calendar 同步。",
+  "author": {
+    "name": "Yilena",
+    "url": "https://github.com/xie480"
+  },
+  "homepage": "https://github.com/xie480/EverDate",
+  "repository": "https://github.com/xie480/EverDate",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "anniversary",
+    "relationships",
+    "local-data"
+  ],
+  "interface": {
+    "displayName": "EverDate",
+    "shortDescription": "纪念日管理与策划",
+    "longDescription": "管理公历、农历纪念日与里程碑，支持分阶段提醒、活动策划和授权 Google Calendar 同步。本地加密保存数据；提醒投递、日历同步与忙闲访问需单独配置和授权，不自动创建任务或外部日历。",
+    "developerName": "Yilena",
+    "category": "Productivity",
+    "capabilities": [
+      "Local CLI",
+      "Private local data",
+      "Authorized Skill integration"
+    ],
+    "websiteURL": "https://github.com/xie480/EverDate",
+    "defaultPrompt": [
+      "用 EverDate 帮我整理已确认的纪念日，并给出准备计划。"
+    ],
+    "brandColor": "#8C566D",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

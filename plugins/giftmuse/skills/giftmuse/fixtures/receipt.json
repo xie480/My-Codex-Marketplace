@@ -1,0 +1,9 @@
+{
+  "schema": "gift_receipt_v1",
+  "person_id": "demo",
+  "id": "r1",
+  "item": "手工相册",
+  "date": "2025-06-01",
+  "feedback": "喜欢纸质相册",
+  "evidence": "示例：本人确认"
+}

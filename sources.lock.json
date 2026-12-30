@@ -120,6 +120,28 @@
       "skill_file_count": 121,
       "skill_tree_sha256": "0449b1954737763d91fbc2e9eeca3e39fcbf81e9c272034653b40bcc2e4e638f",
       "packaging": "Bundled complete upstream Skill and runtime; MIT license and third-party notices preserved; no automatic install or personal data"
+    },
+    {
+      "id": "everdate",
+      "repository": "https://github.com/xie480/EverDate",
+      "version": "0.1.0",
+      "commit": "870553876d45ea159df0e6643cc06c0bd1c7dc86",
+      "release_url": "https://github.com/xie480/EverDate/releases/tag/v0.1.0",
+      "release_zip_sha256": "11503e6c40d92fd5a1f9e1a168dd69149230ffbd6b01a691fcf44cb735dc7710",
+      "skill_file_count": 21,
+      "skill_tree_sha256": "c4fafaa41d62371b4a8c9b5d6efea3f7cb653900d9e23300fccf90aba5da90af",
+      "packaging": "Bundled complete upstream Skill and runtime; MIT license and third-party notices preserved; no automatic install or personal data"
+    },
+    {
+      "id": "giftmuse",
+      "repository": "https://github.com/xie480/GiftMuse",
+      "version": "0.1.0",
+      "commit": "f7a774240e2505ca895e18d0fd5acc8d68b0bb94",
+      "release_url": "https://github.com/xie480/GiftMuse/releases/tag/v0.1.0",
+      "release_zip_sha256": "99f43de6ed335b6cc39c1e20060041de686481f6e6eb2ce9c5676bfb9d224025",
+      "skill_file_count": 13,
+      "skill_tree_sha256": "9eaa45f95a303f68659a6f62a39243d8032039ba57748c7932b78d72a8235d21",
+      "packaging": "Bundled complete upstream Skill and runtime; MIT license and third-party notices preserved; no automatic install or personal data"
     }
   ]
 }

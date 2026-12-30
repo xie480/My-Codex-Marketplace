@@ -18,6 +18,8 @@
 - **[EarnScout](https://github.com/xie480/EarnScout)** · `earnscout`：面向 Dots 的双轨副业机会研究、付费证据核验、私有候选库及复查。
 - **[InterviewPilot](https://github.com/xie480/InterviewPilot)** · `interview-pilot`：面向中国大陆技术研发岗，按 JD、简历与证据统筹多场面试，支持 bagu-drill、AlgoDrill 联动和授权复盘。
 - **[AlgoDrill](https://github.com/xie480/AlgoDrill)** · `algodrill`：Hot 100 本地 GUI、Java真实编译判题、专项和错题复盘，并支持 InterviewPilot 联动。
+- **[EverDate](https://github.com/xie480/EverDate)** · `everdate`：管理公历、农历纪念日与里程碑，支持分阶段提醒、活动策划和授权 Google Calendar 同步。
+- **[GiftMuse](https://github.com/xie480/GiftMuse)** · `giftmuse`：按关系、纪念日、心愿与预算提供有核验依据的礼物建议，支持送礼避雷、反馈和 EverDate 授权交接。
 
 ## 安装
 

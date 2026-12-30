@@ -1,0 +1,16 @@
+.codex/
+.project-context/
+doc/
+__pycache__/
+.venv/
+.ruff_cache/
+*.sqlite*
+*.db*
+*.json
+!tests/fixtures/*.json
+.env*
+*.pem
+*.key
+*.edauth
+.everdate-*
+*.log

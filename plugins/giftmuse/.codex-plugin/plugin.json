@@ -1,0 +1,37 @@
+{
+  "name": "giftmuse",
+  "version": "0.1.0",
+  "description": "按关系、纪念日、心愿与预算提供有核验依据的礼物建议，支持送礼避雷、反馈和 EverDate 授权交接。",
+  "author": {
+    "name": "Yilena",
+    "url": "https://github.com/xie480"
+  },
+  "homepage": "https://github.com/xie480/GiftMuse",
+  "repository": "https://github.com/xie480/GiftMuse",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "anniversary",
+    "relationships",
+    "local-data"
+  ],
+  "interface": {
+    "displayName": "GiftMuse",
+    "shortDescription": "心愿捕捉与送礼顾问",
+    "longDescription": "按关系、纪念日、心愿与预算提供有核验依据的礼物建议，支持送礼避雷、反馈和 EverDate 授权交接。只基于经确认的资料与已核验候选提供建议；不会自动购物、联系他人、读取财务账单或分享个人数据。",
+    "developerName": "Yilena",
+    "category": "Productivity",
+    "capabilities": [
+      "Local CLI",
+      "Private local data",
+      "Authorized Skill integration"
+    ],
+    "websiteURL": "https://github.com/xie480/GiftMuse",
+    "defaultPrompt": [
+      "用 GiftMuse 根据已确认的心愿、预算和送礼对象帮我筛选礼物。"
+    ],
+    "brandColor": "#4E7F78",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "relationship_profile_v1",
+  "person": {
+    "id": "demo",
+    "display_name": "小禾",
+    "relationship": "朋友",
+    "interests": [
+      "摄影"
+    ],
+    "preferences": [
+      "手作"
+    ],
+    "taboos": [
+      "花生"
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "person_id": "demo",
+  "occasion_id": "day",
+  "budget": 10000,
+  "currency": "CNY",
+  "item_cap": 9000,
+  "size": null,
+  "candidates": [
+    {
+      "item": "手工相册",
+      "category": "handmade",
+      "tags": [
+        "朋友",
+        "生日",
+        "摄影",
+        "手作"
+      ],
+      "risks": [],
+      "size": null,
+      "price": 0,
+      "extras": 0,
+      "currency": "CNY",
+      "channel": "自备",
+      "url": null,
+      "checked_at": null,
+      "ready_by": "2099-05-30",
+      "arrived_on": null,
+      "order_by": null
+    },
+    {
+      "item": "一起散步拍照",
+      "category": "experience",
+      "tags": [
+        "摄影"
+      ],
+      "risks": [],
+      "size": null,
+      "price": 0,
+      "extras": 0,
+      "currency": "CNY",
+      "channel": "自备",
+      "url": null,
+      "checked_at": null,
+      "ready_by": "2099-05-30",
+      "arrived_on": null,
+      "order_by": null
+    },
+    {
+      "item": "花生饼干",
+      "category": "surprise",
+      "tags": [
+        "手作"
+      ],
+      "risks": [
+        "花生"
+      ],
+      "size": null,
+      "price": 0,
+      "extras": 0,
+      "currency": "CNY",
+      "channel": "自备",
+      "url": null,
+      "checked_at": null,
+      "ready_by": "2099-05-30",
+      "arrived_on": null,
+      "order_by": null
+    }
+  ]
+}

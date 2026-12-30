@@ -18,6 +18,8 @@ A collection of Codex plugins and Skills maintained by Yilena. It provides a sin
 - **[EarnScout](https://github.com/xie480/EarnScout)** · `earnscout`: Dual-track side-income opportunity research for Dots, paid-demand evidence verification, a private candidate store, and follow-up checks.
 - **[InterviewPilot](https://github.com/xie480/InterviewPilot)** · `interview-pilot`: Multi-interview management, evidence-based preparation, specialist Skill coordination, and retrospective reviews.
 - **[AlgoDrill](https://github.com/xie480/AlgoDrill)** · `algodrill`: Local Java ACM workbench, Hot 100 practice, compilation and judging, review, and InterviewPilot integration.
+- **[EverDate](https://github.com/xie480/EverDate)** · `everdate`: Anniversary tracking, milestone reminders, celebration planning, and authorized Google Calendar synchronization.
+- **[GiftMuse](https://github.com/xie480/GiftMuse)** · `giftmuse`: Evidence-based gift ideas, wish capture, budget and risk checks, feedback, and authorized EverDate integration.
 
 ## Installation
 

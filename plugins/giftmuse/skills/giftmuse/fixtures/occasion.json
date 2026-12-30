@@ -1,0 +1,10 @@
+{
+  "schema": "relationship_occasion_v1",
+  "person_id": "demo",
+  "occasion_id": "day",
+  "title": "生日",
+  "date": "2099-06-01",
+  "timezone": "Asia/Shanghai",
+  "occasion_type": "生日",
+  "preparation_status": "planned"
+}

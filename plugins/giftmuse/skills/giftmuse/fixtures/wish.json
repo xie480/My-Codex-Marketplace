@@ -1,0 +1,8 @@
+{
+  "schema": "gift_wish_v1",
+  "person_id": "demo",
+  "id": "w1",
+  "item": "手工相册",
+  "evidence": "示例：想自己装照片",
+  "confirmed_at": "2025-01-01T00:00:00Z"
+}
