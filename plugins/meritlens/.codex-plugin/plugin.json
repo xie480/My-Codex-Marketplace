@@ -1,0 +1,37 @@
+{
+  "name": "meritlens",
+  "version": "0.1.0",
+  "description": "基于公开原文调查消费品、比较替代方案、核对质量售后风险与升级价值。只在明确授权后使用长期偏好或跨 Skill 预算、礼物需求摘要；不会自动下单、付款或联系商家。",
+  "author": {
+    "name": "Yilena",
+    "url": "https://github.com/xie480"
+  },
+  "homepage": "https://github.com/xie480/MeritLens",
+  "repository": "https://github.com/xie480/MeritLens",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "product-research",
+    "purchase-decision",
+    "evidence"
+  ],
+  "interface": {
+    "displayName": "MeritLens · 鉴物",
+    "shortDescription": "消费品研究与选购决策",
+    "longDescription": "基于公开原文调查消费品、比较替代方案、核对质量售后风险与升级价值。只在明确授权后使用长期偏好或跨 Skill 预算、礼物需求摘要；不会自动下单、付款或联系商家。",
+    "developerName": "Yilena",
+    "category": "Productivity",
+    "capabilities": [
+      "Public source research",
+      "Product comparison",
+      "Authorized Skill integration"
+    ],
+    "websiteURL": "https://github.com/xie480/MeritLens",
+    "defaultPrompt": [
+      "用 MeritLens 调研适合我的同价位替代产品，先核实公开证据。"
+    ],
+    "brandColor": "#476E8F",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

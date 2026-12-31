@@ -142,6 +142,39 @@
       "skill_file_count": 13,
       "skill_tree_sha256": "9eaa45f95a303f68659a6f62a39243d8032039ba57748c7932b78d72a8235d21",
       "packaging": "Bundled complete upstream Skill and runtime; MIT license and third-party notices preserved; no automatic install or personal data"
+    },
+    {
+      "id": "meritlens",
+      "repository": "https://github.com/xie480/MeritLens",
+      "version": "0.1.0",
+      "commit": "7caa751df63164df133b99fc2bc7e965a42c4864",
+      "release_url": "https://github.com/xie480/MeritLens/releases/tag/v0.1.0",
+      "release_zip_sha256": "e99c13b850bcdc4199ca5ca623833ee321173b23aa31c1bcd65d58ac10806d92",
+      "skill_file_count": 18,
+      "skill_tree_sha256": "42f7809c8fe44ae35017475e67645639f80ccdb513b7e1ce9242ea240b0f23db",
+      "packaging": "Bundled complete upstream Skill and runtime; MIT license and third-party notices preserved; no automatic install or personal data"
+    },
+    {
+      "id": "agoramind",
+      "repository": "https://github.com/xie480/AgoraMind",
+      "version": "0.1.0",
+      "commit": "504c4c629ddbe1b56d214acb7fcc1a5932151f3d",
+      "release_url": "https://github.com/xie480/AgoraMind/releases/tag/v0.1.0",
+      "release_zip_sha256": "5cdc6633ffa87226283e70855cd81484ff41dab6297047633e9b725e27f4520c",
+      "skill_file_count": 19,
+      "skill_tree_sha256": "e8260ed91998c6fa987f126470c7b14124f05ece606690c0142fc9ba316f7ba8",
+      "packaging": "Bundled complete upstream Skill and runtime; MIT license and third-party notices preserved; no automatic install or personal data"
+    },
+    {
+      "id": "voxbridge",
+      "repository": "https://github.com/xie480/VoxBridge",
+      "version": "0.1.0",
+      "commit": "28f4aa846aa16954d7aaf8eb91d8ee7419a901e1",
+      "release_url": "https://github.com/xie480/VoxBridge/releases/tag/v0.1.0",
+      "release_zip_sha256": "ad396a847038add9ff5c0f11f80b9747d1771432408005bd62e9f735efdf84de",
+      "skill_file_count": 13,
+      "skill_tree_sha256": "c2756e458b4e064a7388a279dfeaf96afaa149d25b77695f0e97558de7fe28e2",
+      "packaging": "Bundled complete upstream Skill and runtime; MIT license and third-party notices preserved; no automatic install or personal data"
     }
   ]
 }

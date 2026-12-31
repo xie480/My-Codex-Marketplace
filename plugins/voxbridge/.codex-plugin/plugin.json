@@ -1,0 +1,38 @@
+{
+  "name": "voxbridge",
+  "version": "0.1.0",
+  "description": "面向本地 Agent 和获准访问本机的 Dots，调用用户已配置的 Windows VoxCPM2，支持授权音色管理、多角色分段合成、音频合并和片段级字幕。不包含模型或真实音色，不回退到云服务。",
+  "author": {
+    "name": "Yilena",
+    "url": "https://github.com/xie480"
+  },
+  "homepage": "https://github.com/xie480/VoxBridge",
+  "repository": "https://github.com/xie480/VoxBridge",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "text-to-speech",
+    "local-cli",
+    "voice",
+    "subtitle"
+  ],
+  "interface": {
+    "displayName": "VoxBridge",
+    "shortDescription": "本机语音合成与配音交付",
+    "longDescription": "面向本地 Agent 和获准访问本机的 Dots，调用用户已配置的 Windows VoxCPM2，支持授权音色管理、多角色分段合成、音频合并和片段级字幕。不包含模型或真实音色，不回退到云服务。",
+    "developerName": "Yilena",
+    "category": "Productivity",
+    "capabilities": [
+      "Local CLI",
+      "Authorized voice references",
+      "Audio and subtitle delivery"
+    ],
+    "websiteURL": "https://github.com/xie480/VoxBridge",
+    "defaultPrompt": [
+      "用 VoxBridge 检查已配置的本机环境，先给出试听与交付准备建议。"
+    ],
+    "brandColor": "#397F77",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

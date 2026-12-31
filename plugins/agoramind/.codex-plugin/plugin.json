@@ -1,0 +1,37 @@
+{
+  "name": "agoramind",
+  "version": "0.1.0",
+  "description": "发现前沿技术议题，依据可核验证据开展开放讨论、记录论证关系和复盘。私有历史、思辨画像和每日邀请仅在明确授权后使用，不自动保存聊天、修改其他档案或创建调度。",
+  "author": {
+    "name": "Yilena",
+    "url": "https://github.com/xie480"
+  },
+  "homepage": "https://github.com/xie480/AgoraMind",
+  "repository": "https://github.com/xie480/AgoraMind",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "technical-debate",
+    "argument-review",
+    "local-data"
+  ],
+  "interface": {
+    "displayName": "AgoraMind · 思辨",
+    "shortDescription": "技术议题讨论与论证复盘",
+    "longDescription": "发现前沿技术议题，依据可核验证据开展开放讨论、记录论证关系和复盘。私有历史、思辨画像和每日邀请仅在明确授权后使用，不自动保存聊天、修改其他档案或创建调度。",
+    "developerName": "Yilena",
+    "category": "Productivity",
+    "capabilities": [
+      "Evidence-based discussion",
+      "Local SQLite CLI",
+      "Private local data"
+    ],
+    "websiteURL": "https://github.com/xie480/AgoraMind",
+    "defaultPrompt": [
+      "用 AgoraMind 推荐一个值得深入讨论的技术议题，先说明证据和争议。"
+    ],
+    "brandColor": "#766198",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}
