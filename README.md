@@ -1,6 +1,6 @@
-# My Codex Marketplace
+<h1 align="center">My Codex Marketplace</h1>
 
-简体中文 | [English](README.en.md)
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
 
 由 Yilena 维护的 Codex 插件与 Skills 集合。统一分发已经公开发布的开发与个人效率工具，按需安装，不会自动启用第三方服务或执行本地任务。
 

@@ -1,6 +1,6 @@
-# My Codex Marketplace
+<h1 align="center">My Codex Marketplace</h1>
 
-[Simplified Chinese](README.md) | English
+<p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
 A collection of Codex plugins and Skills maintained by Yilena. It provides a single distribution channel for publicly released development and personal productivity tools, installed on demand without automatically enabling third-party services or executing local tasks.
 
