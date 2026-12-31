@@ -1,2 +1,8 @@
 # Preserve the pinned release bytes without platform newline conversion.
 * -text whitespace=cr-at-eol,blank-at-eol,space-before-tab
+
+# Nested upstream .gitattributes set text=auto. Keep these pinned LF archives
+# byte-identical on Windows checkouts even when core.autocrlf=true.
+plugins/meritlens/skills/meritlens/** eol=lf
+plugins/agoramind/skills/agoramind/** eol=lf
+plugins/voxbridge/skills/voxbridge/** eol=lf

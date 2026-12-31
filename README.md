@@ -20,9 +20,9 @@
 - **[AlgoDrill](https://github.com/xie480/AlgoDrill)** · `algodrill`：Hot 100 本地 GUI、Java真实编译判题、专项和错题复盘，并支持 InterviewPilot 联动。
 - **[EverDate](https://github.com/xie480/EverDate)** · `everdate`：管理公历、农历纪念日与里程碑，支持分阶段提醒、活动策划和授权 Google Calendar 同步。
 - **[GiftMuse](https://github.com/xie480/GiftMuse)** · `giftmuse`：按关系、纪念日、心愿与预算提供有核验依据的礼物建议，支持送礼避雷、反馈和 EverDate 授权交接。
-- **[MeritLens](https://github.com/xie480/MeritLens)** · \`meritlens\`：基于公开原文调查消费品、比较替代方案、核对质量售后风险与升级价值。只在明确授权后使用长期偏好或跨 Skill 预算、礼物需求摘要；不会自动下单、付款或联系商家。
-- **[AgoraMind](https://github.com/xie480/AgoraMind)** · \`agoramind\`：发现前沿技术议题，依据可核验证据开展开放讨论、记录论证关系和复盘。私有历史、思辨画像和每日邀请仅在明确授权后使用，不自动保存聊天、修改其他档案或创建调度。
-- **[VoxBridge](https://github.com/xie480/VoxBridge)** · \`voxbridge\`：面向本地 Agent 和获准访问本机的 Dots，调用用户已配置的 Windows VoxCPM2，支持授权音色管理、多角色分段合成、音频合并和片段级字幕。不包含模型或真实音色，不回退到云服务。
+- **[MeritLens](https://github.com/xie480/MeritLens)** · `meritlens`：基于公开原文调查消费品、比较替代方案、核对质量售后风险与升级价值。只在明确授权后使用长期偏好或跨 Skill 预算、礼物需求摘要；不会自动下单、付款或联系商家。
+- **[AgoraMind](https://github.com/xie480/AgoraMind)** · `agoramind`：发现前沿技术议题，依据可核验证据开展开放讨论、记录论证关系和复盘。私有历史、思辨画像和每日邀请仅在明确授权后使用，不自动保存聊天、修改其他档案或创建调度。
+- **[VoxBridge](https://github.com/xie480/VoxBridge)** · `voxbridge`：面向本地 Agent 和获准访问本机的 Dots，调用用户已配置的 Windows VoxCPM2，支持授权音色管理、多角色分段合成、音频合并和片段级字幕。不包含模型或真实音色，不回退到云服务。
 
 
 ## 安装

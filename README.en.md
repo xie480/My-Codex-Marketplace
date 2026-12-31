@@ -20,9 +20,9 @@ A collection of Codex plugins and Skills maintained by Yilena. It provides a sin
 - **[AlgoDrill](https://github.com/xie480/AlgoDrill)** · `algodrill`: Local Java ACM workbench, Hot 100 practice, compilation and judging, review, and InterviewPilot integration.
 - **[EverDate](https://github.com/xie480/EverDate)** · `everdate`: Anniversary tracking, milestone reminders, celebration planning, and authorized Google Calendar synchronization.
 - **[GiftMuse](https://github.com/xie480/GiftMuse)** · `giftmuse`: Evidence-based gift ideas, wish capture, budget and risk checks, feedback, and authorized EverDate integration.
-- **[MeritLens](https://github.com/xie480/MeritLens)** · \`meritlens\`: Evidence-based product research and alternatives, quality and after-sales risk, and upgrade decisions without purchasing or contacting sellers.
-- **[AgoraMind](https://github.com/xie480/AgoraMind)** · \`agoramind\`: Find worthwhile technical topics, discuss evidence, review arguments, and manage explicitly authorized local discussion records.
-- **[VoxBridge](https://github.com/xie480/VoxBridge)** · \`voxbridge\`: Local Windows VoxCPM2 voice synthesis and role-based narration with authorized voice references and segment-level subtitles.
+- **[MeritLens](https://github.com/xie480/MeritLens)** · `meritlens`: Evidence-based product research and alternatives, quality and after-sales risk, and upgrade decisions without purchasing or contacting sellers.
+- **[AgoraMind](https://github.com/xie480/AgoraMind)** · `agoramind`: Find worthwhile technical topics, discuss evidence, review arguments, and manage explicitly authorized local discussion records.
+- **[VoxBridge](https://github.com/xie480/VoxBridge)** · `voxbridge`: Local Windows VoxCPM2 voice synthesis and role-based narration with authorized voice references and segment-level subtitles.
 
 
 ## Installation
