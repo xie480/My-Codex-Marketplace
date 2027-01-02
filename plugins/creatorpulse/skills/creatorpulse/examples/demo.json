@@ -1,0 +1,201 @@
+[
+  {
+    "kind": "work",
+    "id": "demo1",
+    "at": "2026-12-19T18:00:00+08:00",
+    "rev": 1,
+    "data": {
+      "account": "demo",
+      "work": "demo1",
+      "published": "2026-12-19T18:00:00+08:00",
+      "media": "photo",
+      "status": "public",
+      "pages": 4,
+      "tags": {
+        "genre": "插画",
+        "ip": "虚构岛",
+        "character": "云团",
+        "series": "雨天",
+        "episode": "1",
+        "theme": "重逢"
+      }
+    }
+  },
+  {
+    "kind": "snapshot",
+    "id": "s1",
+    "at": "2026-12-19T19:00:00+08:00",
+    "rev": 1,
+    "data": {
+      "account": "demo",
+      "work": "demo1",
+      "source": "center",
+      "scope": "stage",
+      "period": "lifetime",
+      "metrics": {
+        "plays": 0,
+        "likes": 0,
+        "images": "dash"
+      }
+    }
+  },
+  {
+    "kind": "snapshot",
+    "id": "s2",
+    "at": "2026-12-20T18:00:00+08:00",
+    "rev": 1,
+    "data": {
+      "account": "demo",
+      "work": "demo1",
+      "source": "center",
+      "scope": "stage",
+      "period": "lifetime",
+      "metrics": {
+        "plays": 100,
+        "likes": 6,
+        "saves": 2,
+        "comments": 1,
+        "shares": 1,
+        "gained": 2,
+        "images": 2.5,
+        "swipe": 0.2
+      }
+    }
+  },
+  {
+    "kind": "snapshot",
+    "id": "day",
+    "at": "2026-12-20T18:00:00+08:00",
+    "rev": 1,
+    "data": {
+      "account": "demo",
+      "source": "export",
+      "scope": "fans",
+      "period": "2026-12-19/2026-12-19",
+      "metrics": {
+        "net": -1,
+        "lost": 3,
+        "gained": 2,
+        "returning": "threshold"
+      }
+    }
+  },
+  {
+    "kind": "draft",
+    "id": "d1",
+    "at": "2026-12-20T18:00:00+08:00",
+    "rev": 1,
+    "data": {
+      "draft": "d1",
+      "ip": "虚构岛",
+      "character": "云团",
+      "direction": "单人雨后回眸",
+      "material": "草图A",
+      "feasible": true
+    }
+  },
+  {
+    "kind": "link",
+    "id": "demo1",
+    "at": "2026-12-20T18:00:00+08:00",
+    "rev": 1,
+    "data": {
+      "work": "demo1",
+      "published": "2026-12-19T18:00:00+08:00",
+      "draft": "d1",
+      "state": "confirmed"
+    }
+  },
+  {
+    "kind": "signal",
+    "id": "pref",
+    "at": "2026-12-20T18:00:00+08:00",
+    "rev": 1,
+    "data": {
+      "dimension": "ip",
+      "value": "虚构岛",
+      "origin": "platform",
+      "state": "enabled",
+      "advice": "再测两期",
+      "confidence": "low",
+      "works": [
+        "demo1"
+      ],
+      "start": "2026-12-19T18:00:00+08:00",
+      "end": "2026-12-20T18:00:00+08:00"
+    }
+  },
+  {
+    "kind": "peer",
+    "id": "peer1",
+    "at": "2026-12-20T18:00:00+08:00",
+    "rev": 1,
+    "data": {
+      "tier": "candidate",
+      "genre": "插画",
+      "evidence": "合成公开页 A"
+    }
+  },
+  {
+    "kind": "trend",
+    "id": "rain",
+    "at": "2026-12-20T18:00:00+08:00",
+    "rev": 1,
+    "data": {
+      "ip": "虚构岛",
+      "character": "云团",
+      "theme": "重逢",
+      "evidence": "合成活动页 B，讨论量上升",
+      "reason": "有同角色草图",
+      "expires": "2026-12-24T18:00:00+08:00",
+      "condition": "活动结束",
+      "feasible": true,
+      "fiction": "IF"
+    }
+  },
+  {
+    "kind": "comment",
+    "id": "group1",
+    "at": "2026-12-20T18:00:00+08:00",
+    "rev": 1,
+    "data": {
+      "work": "demo1",
+      "category": "sequel",
+      "subject": "云团",
+      "count": 2,
+      "evidence": "合成抽样 C",
+      "quality": "valid"
+    }
+  },
+  {
+    "kind": "experiment",
+    "id": "e1",
+    "at": "2026-12-20T18:00:00+08:00",
+    "rev": 1,
+    "data": {
+      "goal": "测试时段",
+      "hypothesis": "晚间更好",
+      "variable": "slot",
+      "works": [
+        "demo1"
+      ],
+      "window": "24h",
+      "samples": 1,
+      "result": "尚无对照",
+      "confidence": "low",
+      "advice": "午间复验",
+      "state": "unverified"
+    }
+  },
+  {
+    "kind": "block",
+    "id": "b1",
+    "at": "2026-12-20T18:00:00+08:00",
+    "rev": 1,
+    "data": {
+      "source": "center",
+      "reason": "offline",
+      "state": "open"
+    }
+  }
+]

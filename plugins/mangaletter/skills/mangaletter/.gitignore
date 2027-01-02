@@ -1,0 +1,10 @@
+.codex/
+.project-context/
+doc/
+__pycache__/
+.ruff_cache/
+outputs/
+*.png
+*.ttf
+*.ttc
+*.otf

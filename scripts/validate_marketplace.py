@@ -20,7 +20,11 @@ for item in m["plugins"]:
     seen.add(name)
     spec=locked[name]
     assert re.fullmatch(r"[0-9a-f]{40}",spec["commit"])
-    assert re.fullmatch(r"[0-9a-f]{64}",spec["release_zip_sha256"])
+    if "source_archive_sha256" in spec:
+        assert re.fullmatch(r"[0-9a-f]{64}",spec["source_archive_sha256"])
+        assert spec["source_archive_url"] == spec["repository"].replace("https://github.com/", "https://codeload.github.com/") + "/zip/" + spec["commit"]
+    else:
+        assert re.fullmatch(r"[0-9a-f]{64}",spec["release_zip_sha256"])
     assert item["policy"]["installation"]=="AVAILABLE"
     source=item["source"]
     if source["source"]=="url":
@@ -53,5 +57,5 @@ for item in m["plugins"]:
         assert re.search(r"^description:\s*\S+",text,re.M)
     print(name,spec["version"],len(files),"skill(s)")
 assert seen==set(locked)
-assert len(seen)==17, "Expected seventeen plugins"
+assert len(seen)==19, "Expected nineteen plugins"
 print("Marketplace structure verified:",len(seen),"plugins")

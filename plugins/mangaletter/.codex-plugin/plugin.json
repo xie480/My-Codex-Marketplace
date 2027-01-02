@@ -1,0 +1,38 @@
+{
+  "name": "mangaletter",
+  "version": "0.1.0",
+  "description": "为漫画插画与系列图文添加用户提供的台词，支持保护区域、自动排版、竖排气泡、手机预览和局部修改；保留原图，不自动上传。",
+  "author": {
+    "name": "Yilena",
+    "url": "https://github.com/xie480"
+  },
+  "homepage": "https://github.com/xie480/MangaLetter",
+  "repository": "https://github.com/xie480/MangaLetter",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "comic",
+    "manga",
+    "lettering",
+    "layout"
+  ],
+  "interface": {
+    "displayName": "MangaLetter",
+    "shortDescription": "漫画气泡自动排版与嵌字",
+    "longDescription": "为漫画插画与系列图文添加用户提供的台词，支持保护区域、自动排版、竖排气泡、手机预览和局部修改；保留原图，不自动上传。",
+    "developerName": "Yilena",
+    "category": "Productivity",
+    "capabilities": [
+      "Automatic lettering layout",
+      "Protected regions and original preservation",
+      "Local revisions and mobile previews"
+    ],
+    "websiteURL": "https://github.com/xie480/MangaLetter",
+    "defaultPrompt": [
+      "使用 MangaLetter 给我提供的图和台词排版气泡，保护关键画面并先给出预览。"
+    ],
+    "brandColor": "#875B90",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

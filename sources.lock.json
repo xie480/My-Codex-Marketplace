@@ -175,6 +175,28 @@
       "skill_file_count": 13,
       "skill_tree_sha256": "c2756e458b4e064a7388a279dfeaf96afaa149d25b77695f0e97558de7fe28e2",
       "packaging": "Bundled complete upstream Skill and runtime; MIT license and third-party notices preserved; no automatic install or personal data"
+    },
+    {
+      "id": "mangaletter",
+      "repository": "https://github.com/xie480/MangaLetter",
+      "version": "0.1.0",
+      "commit": "0b217b0502054dced3d898319498fbe2fab1b894",
+      "source_archive_url": "https://codeload.github.com/xie480/MangaLetter/zip/0b217b0502054dced3d898319498fbe2fab1b894",
+      "source_archive_sha256": "4479e405da841c35edee5b88105d6f3051e759ea937232dc78f6ccddf78c3e97",
+      "skill_file_count": 12,
+      "skill_tree_sha256": "a330a068f155cc62b866e06fa9dc580cd03fce60e8baf670a64cdb50066ca662",
+      "packaging": "Bundled complete commit-pinned public Skill and CLI; MIT license preserved; no automatic install or personal data"
+    },
+    {
+      "id": "creatorpulse",
+      "repository": "https://github.com/xie480/CreatorPulse",
+      "version": "0.1.0",
+      "commit": "90e3d06967958af5cfd29c389efd855d43bd3c07",
+      "source_archive_url": "https://codeload.github.com/xie480/CreatorPulse/zip/90e3d06967958af5cfd29c389efd855d43bd3c07",
+      "source_archive_sha256": "dddea1a4373488e21da10e7048655e39635c500501a4153169e70494a7f20ad3",
+      "skill_file_count": 10,
+      "skill_tree_sha256": "3ce9139e302c8cb918bcd51e32df7eeb8eb59ef2eb92db43e6c93937a569ac1c",
+      "packaging": "Bundled complete commit-pinned public Skill and CLI; MIT license preserved; no automatic install or personal data"
     }
   ]
 }

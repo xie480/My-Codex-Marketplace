@@ -23,6 +23,8 @@
 - **[MeritLens](https://github.com/xie480/MeritLens)** · `meritlens`：基于公开原文调查消费品、比较替代方案、核对质量售后风险与升级价值。只在明确授权后使用长期偏好或跨 Skill 预算、礼物需求摘要；不会自动下单、付款或联系商家。
 - **[AgoraMind](https://github.com/xie480/AgoraMind)** · `agoramind`：发现前沿技术议题，依据可核验证据开展开放讨论、记录论证关系和复盘。私有历史、思辨画像和每日邀请仅在明确授权后使用，不自动保存聊天、修改其他档案或创建调度。
 - **[VoxBridge](https://github.com/xie480/VoxBridge)** · `voxbridge`：面向本地 Agent 和获准访问本机的 Dots，调用用户已配置的 Windows VoxCPM2，支持授权音色管理、多角色分段合成、音频合并和片段级字幕。不包含模型或真实音色，不回退到云服务。
+- **[MangaLetter](https://github.com/xie480/MangaLetter)** · `mangaletter`：为漫画插画与系列图文添加用户提供的台词，支持保护区域、自动排版、竖排气泡、手机预览和局部修改；保留原图，不自动上传。
+- **[CreatorPulse](https://github.com/xie480/CreatorPulse)** · `creatorpulse`：抖音创作者运营分析：授权观察公开与创作者中心指标，记录阶段快照、对标研究、复盘与投稿建议，支持日报、周报、月报和受控的 HueLoom 反馈。
 
 
 ## 安装
@@ -58,7 +60,7 @@ codex plugin remove frontend-component-research@my-codex-marketplace
 ## 运行边界
 
 - 插件是可选安装，不自动执行磁盘清理、上传记忆、部署定时任务或发送消息。Storage Guardian 的删除仍需用户审批；VitaTrace 默认本地加密，并且必须先获得建档与问询同意。ScaleAtlas 不自动安装依赖或压测；ScaleProof 不修改画像、没有明确隔离授权只做审查与计划，不向生产或未知目标发请求；EarnScout 仅做研究，不自动注册、发布、接单、联系他人、付费或配置后台任务。
-- 发行包来自已验证的公开 Release，不包含个人健康档案、记忆数据库、访问密钥、个人配置或生产日志。
+- 发行包来自已验证的公开 Release 或固定提交的源码归档，不包含个人健康档案、记忆数据库、访问密钥、个人配置或生产日志。
 - 此处是 GitHub 托管、可自行安装的 Codex Marketplace，并非 OpenAI 官方公共插件目录。
 - [sources.lock.json](sources.lock.json) 记录来源仓库、版本与提交。Codex Task Review 使用固定上游提交，其余插件使用公开版本中的代码和 Skill 封装为可安装目录。
 

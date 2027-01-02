@@ -1,0 +1,38 @@
+{
+  "name": "creatorpulse",
+  "version": "0.1.0",
+  "description": "抖音创作者运营分析：授权观察公开与创作者中心指标，记录阶段快照、对标研究、复盘与投稿建议，支持日报、周报、月报和受控的 HueLoom 反馈。",
+  "author": {
+    "name": "Yilena",
+    "url": "https://github.com/xie480"
+  },
+  "homepage": "https://github.com/xie480/CreatorPulse",
+  "repository": "https://github.com/xie480/CreatorPulse",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "douyin",
+    "creator-analytics",
+    "reporting",
+    "recommendations"
+  ],
+  "interface": {
+    "displayName": "CreatorPulse",
+    "shortDescription": "抖音创作者监控与运营建议",
+    "longDescription": "抖音创作者运营分析：授权观察公开与创作者中心指标，记录阶段快照、对标研究、复盘与投稿建议，支持日报、周报、月报和受控的 HueLoom 反馈。",
+    "developerName": "Yilena",
+    "category": "Productivity",
+    "capabilities": [
+      "Authorized metrics observation",
+      "Daily, weekly and monthly reports",
+      "Publishing recommendations"
+    ],
+    "websiteURL": "https://github.com/xie480/CreatorPulse",
+    "defaultPrompt": [
+      "使用 CreatorPulse 分析我已授权的创作者数据，为下一次投稿提供明确的时间和题材建议。"
+    ],
+    "brandColor": "#397B85",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

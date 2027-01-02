@@ -1,0 +1,11 @@
+.codex/
+.project-context/
+doc/
+__pycache__/
+.ruff_cache/
+*.db*
+*.sqlite*
+*.csv
+*.json
+!examples/*.json
+.env*

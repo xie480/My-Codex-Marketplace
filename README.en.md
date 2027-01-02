@@ -23,6 +23,8 @@ A collection of Codex plugins and Skills maintained by Yilena. It provides a sin
 - **[MeritLens](https://github.com/xie480/MeritLens)** · `meritlens`: Evidence-based product research and alternatives, quality and after-sales risk, and upgrade decisions without purchasing or contacting sellers.
 - **[AgoraMind](https://github.com/xie480/AgoraMind)** · `agoramind`: Find worthwhile technical topics, discuss evidence, review arguments, and manage explicitly authorized local discussion records.
 - **[VoxBridge](https://github.com/xie480/VoxBridge)** · `voxbridge`: Local Windows VoxCPM2 voice synthesis and role-based narration with authorized voice references and segment-level subtitles.
+- **[MangaLetter](https://github.com/xie480/MangaLetter)** · `mangaletter`: Automatic comic balloon lettering, protected image regions, vertical text, phone previews and local edits without changing the original image.
+- **[CreatorPulse](https://github.com/xie480/CreatorPulse)** · `creatorpulse`: Authorized Douyin creator analytics, evidence-based snapshots, peer research, reporting, publishing recommendations and controlled HueLoom feedback.
 
 
 ## Installation
@@ -58,7 +60,7 @@ Uninstalling a plugin does not delete user data. Back up settings according to t
 ## Operational Boundaries
 
 - All plugins are optional. They do not automatically clean disk storage, upload memories, deploy scheduled tasks, or send messages. Storage Guardian still requires user approval for deletion. VitaTrace uses local encryption by default and requires consent before creating records or initiating follow-ups. ScaleAtlas does not automatically install dependencies or run load tests. ScaleProof does not modify profiles; without explicit authorization for an isolated environment, it only performs analysis and planning and does not send requests to production or unknown targets. EarnScout only performs research; it does not automatically register, publish, accept orders, contact people, pay, or configure background tasks.
-- Distribution packages come from verified public Releases and do not contain personal health records, memory databases, access keys, personal configuration, or production logs.
+- Distribution packages come from verified public Releases or commit-pinned source archives and do not contain personal health records, memory databases, access keys, personal configuration, or production logs.
 - This is a self-installable Codex Marketplace hosted on GitHub, not the official public OpenAI plugin catalog.
 - [sources.lock.json](sources.lock.json) records upstream repositories, versions, and commits. Codex Task Review uses a pinned upstream commit; the other plugins package code and Skills from public versions into installable directories.
 
